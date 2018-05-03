@@ -8,7 +8,7 @@ VirtualBox、Vagrant、Dockerを使った開発環境簡単構築.
 をやる。
 
 
-## Create JIBAKUREI development on VM
+## Create JIBAKUREI on VM
 
 1) Clone repository JIBAKUREI
 
