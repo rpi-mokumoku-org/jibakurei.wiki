@@ -33,7 +33,9 @@ git clone git@github.com:rpi-mokumoku-org/shaman.git {*}/share/jibakurei/shaman
 4) Startup
 
 ```
-cd {*}/share/jibakurei
+cd {coreos}
+vagrant ssh
+cd share/jibakurei/
 docker-compose up -d
 ```
 
