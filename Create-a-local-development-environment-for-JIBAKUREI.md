@@ -13,26 +13,27 @@ VirtualBox、Vagrant、Dockerを使った開発環境簡単構築.
 1) Clone repository JIBAKUREI
 
 ```
-git clone git@github.com:rpi-mokumoku-org/jibakurei.git ./{jibakurei dir}
-cd {jibakurei dir}
+git clone git@github.com:rpi-mokumoku-org/jibakurei.git {*}/share/jibakurei
+cd {*}/share/jibakurei
 ```
+※{*}/share：Create VM with CoreOS で作成したディレクトリ
 
 2) Clone repository ITAKO
 
 ```
-git clone git@github.com:rpi-mokumoku-org/itako.git ./{jibakurei dir}/itako
+git clone git@github.com:rpi-mokumoku-org/itako.git {*}/share/jibakurei/itako
 ```
 
 3) Clone repository SHAMAN
 
 ```
-git clone git@github.com:rpi-mokumoku-org/shaman.git ./{jibakurei dir}/shaman
+git clone git@github.com:rpi-mokumoku-org/shaman.git {*}/share/jibakurei/shaman
 ```
 
 4) Startup
 
 ```
-cd {jibakurei dir}
+cd {*}/share/jibakurei
 docker-compose up -d
 ```
 
