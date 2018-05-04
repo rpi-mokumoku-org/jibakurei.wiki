@@ -20,13 +20,19 @@ cd {*}/share/jibakurei
 
 2) Clone repository ITAKO
 
+git cloneはwindows環境でもできるが、coreos内で行うこと。そうしないとファイルシステムの違い問題でclone直後に差分が発生する。
 ```
+cd {coreos}
+vagrant ssh
 git clone git@github.com:rpi-mokumoku-org/itako.git {*}/share/jibakurei/itako
 ```
 
 3) Clone repository SHAMAN
 
+git cloneはwindows環境でもできるが、coreos内で行うこと。そうしないと...同上
 ```
+cd {coreos}
+vagrant ssh
 git clone git@github.com:rpi-mokumoku-org/shaman.git {*}/share/jibakurei/shaman
 ```
 
